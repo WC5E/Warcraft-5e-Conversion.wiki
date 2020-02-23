@@ -1,0 +1,1 @@
+Note dump for different ideas for the 3.0 Warlock changes. 
