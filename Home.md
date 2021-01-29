@@ -2,7 +2,7 @@ This is the WC5E Wiki homepage, which is a resource for information about the wo
 
 # About the Project
 
-This project is a collaborative effort, featuring a growing, changing team of D&D players and Warcraft fans who want to bring their game to Azeroth. The goals of the project are, short and sweet, the following: 
+This project is a collaborative effort, featuring a growing, changing team of D&D players and Warcraft fans who want to bring their game to Azeroth. The goals of the project are pretty short and sweet. At the end of the day, all we really want to do is to:
 
 1. Work together to grow a kickass community. 
 
