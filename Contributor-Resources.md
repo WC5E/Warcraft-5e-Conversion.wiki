@@ -2,7 +2,7 @@ This page is as summary of resources that Contributors on the project should hav
 
 ## Using Github with the Project
 
-The core Contributors to the project should have an account on Github, be added as a Contributor to this repo, and read thje following: 
+The core Contributors to the project should have an account on Github, be added as a Contributor to this repo, and read the following guides on how to use Github: 
 
 - How Git works:  https://guides.github.com/introduction/git-handbook/
 
