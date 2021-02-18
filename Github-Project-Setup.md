@@ -1,5 +1,7 @@
 This doc should contain all the things needed to keep eye on how this Github project is set up. 
 
+If you're not super familiar with Github, it is suggested that you read the "Using Github with the Project" part of the [Contributor Resources](https://github.com/Jihia/Warcraft-5e-Conversion/wiki/Contributor-Resources).
+
 ## Kanban Boards
 
 The project uses a number of Kanban boards here on Github to keep track of issues. What to prioritize when, what is in the scope of a given release, and so forth. 
@@ -15,13 +17,17 @@ This project uses a slightly different take on [feature branching](https://guide
 
 `<topic>/<branch-name>`
 
-The `<topic>/` of the branch should be the section of the book affected. The `<branch-name>` should summarise the specific part being changed.
+The `<topic>/` of the branch should be the section of the book affected. The `<branch-name>` should summarise the specific part being changed. Here are some that can be used (though it's not an exhaustive list; generally it should just be the category the changed content fits in).
+
+`docs/`, `book/`, `race/`, `class/`, `spells/`, `feats/`, `monster/`
 
 The following are good examples of branch names for the project:
 
-* `race/orc-traits`
+* `docs/new-readme`
 
-* `spell/mage-spell-list`
+* `race/orc-traits-revisit`
+
+* `spell/mage-release-2`
 
 * `class/rebalance-warrior-features`
 
