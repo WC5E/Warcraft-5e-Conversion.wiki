@@ -15,3 +15,9 @@ This project is a collaborative effort, featuring a growing, changing team of D&
 For the people involved in contributing to the project, it is important to read and keep by the project's community guidelines. 
 
 [Link to the Contributor Community Guidelines](https://github.com/Jihia/Warcraft-5e-Conversion/wiki/Contributor-Community-Guidelines)
+
+### Github Resources
+
+These are links to useful information about how this repository is set up.
+
+[How how the Github project setup is laid out](https://github.com/Jihia/Warcraft-5e-Conversion/wiki/Github-Project-Setup)
