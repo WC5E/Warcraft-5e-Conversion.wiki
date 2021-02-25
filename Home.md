@@ -20,4 +20,6 @@ For the people involved in contributing to the project, it is important to read 
 
 These are links to useful information about how this repository is set up.
 
-[How how the Github project setup is laid out](https://github.com/Jihia/Warcraft-5e-Conversion/wiki/Github-Project-Setup)
+[How the Github project setup is laid out](https://github.com/Jihia/Warcraft-5e-Conversion/wiki/Github-Project-Setup)
+
+[Maintaining the thank-you part of the Readme](https://github.com/WC5E/Warcraft-5e-Conversion/wiki/Credits-Page-Details)
